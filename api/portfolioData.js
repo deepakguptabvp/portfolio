@@ -4,7 +4,7 @@ export const portfolioData = {
   location: 'Delhi NCR, India',
 
   summary:
-    'Frontend Developer with 3.5 years of experience building responsive, scalable, and user-focused web applications using React.js, Next.js, JavaScript, TypeScript, Redux Toolkit, and Tailwind CSS. Experienced in developing enterprise-level HRMS applications, integrating REST APIs, optimizing frontend performance, and building reusable UI components.',
+    'Frontend Developer with 3.5+ years of experience building responsive, scalable, and user-focused web applications using React.js, Next.js, JavaScript, TypeScript, Redux Toolkit, and Tailwind CSS. Experienced in developing enterprise-level HRMS applications, integrating REST APIs, optimizing frontend performance, and building reusable UI components.',
 
   skills: [
     'JavaScript',

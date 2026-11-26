@@ -18,7 +18,7 @@ const WorkExperience = () => {
           Professional <span className="text-purple">Experience</span>
         </h2>
         <p className="text-slate-600 text-center max-w-2xl mx-auto mb-16 text-sm sm:text-base">
-          3+ years of building enterprise-grade applications, scalable UI systems, and client solutions.
+          3.5+ years of building enterprise-grade applications, scalable UI systems, and client solutions.
         </p>
 
         <div className="max-w-3xl mx-auto">

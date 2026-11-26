@@ -38,7 +38,7 @@ const Hero = () => {
   }, [displayText, isDeleting, roleIndex]);
 
   const stats = [
-    { label: "Experience", value: "3+ Years", icon: FaCheckCircle },
+    { label: "Experience", value: "3.5+ Years", icon: FaCheckCircle },
     { label: "Completed Projects", value: "5+", icon: FaLaptopCode },
     { label: "Code Architecture", value: "Enterprise", icon: FaCode },
   ];
@@ -64,7 +64,7 @@ const Hero = () => {
             {/* Senior Experience Pill */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple/10 border border-purple/20 text-purple text-xs font-bold uppercase tracking-wider shadow-xs">
               <span className="w-2 h-2 rounded-full bg-purple animate-ping" />
-              <span>Frontend Developer • 3+ Years</span>
+              <span>Frontend Developer • 3.5+ Years</span>
             </div>
 
             <h1
@@ -83,7 +83,7 @@ const Hero = () => {
 
             <p className="text-base sm:text-lg text-slate-600 max-w-xl leading-relaxed">
               Passionate about architecting responsive, ultra-fast, and accessible web solutions. Bringing{" "}
-              <strong className="text-slate-900 font-semibold">3+ years of enterprise experience</strong> turning complex
+              <strong className="text-slate-900 font-semibold">3.5+ years of enterprise experience</strong> turning complex
               business requirements into clean, scalable interfaces.
             </p>
 
@@ -91,7 +91,7 @@ const Hero = () => {
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 px-6 py-3.5 bg-gradient-to-r from-purple to-indigo-600 hover:from-purple-dark hover:to-indigo-700 text-white font-semibold rounded-xl shadow-md shadow-purple/25 hover:shadow-lg hover:shadow-purple/35 transition-all duration-200"
+                className="inline-flex items-center gap-2 px-6 py-3.5 bg-linear-to-r from-purple to-indigo-600 hover:from-purple-dark hover:to-indigo-700 text-white font-semibold rounded-xl shadow-md shadow-purple/25 hover:shadow-lg hover:shadow-purple/35 transition-all duration-200"
               >
                 <span>View Featured Work</span>
                 <FaArrowRight className="text-xs" />

@@ -48,7 +48,7 @@ const About = () => {
               <p className="text-slate-600 leading-relaxed mb-4 text-base">
                 I'm a{" "}
                 <strong className="text-slate-900 font-semibold">
-                  Frontend developer with over 3+ years of professional experience
+                  Frontend developer with 3.5+ years of professional experience
                 </strong>{" "}
                 building scalable, responsive, and business-focused web applications. My expertise lies in React.js, JavaScript, TypeScript, Next.js, Redux Toolkit, Tailwind CSS, and REST API integrations, with a strong focus on developing maintainable and high-performance user interfaces.
               </p>
