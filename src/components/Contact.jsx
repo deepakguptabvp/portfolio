@@ -84,7 +84,7 @@ const Contact = () => {
                   Open to Frontend Developer &amp; Full Stack Developer Roles
                 </p>
                 <p className="text-slate-600 text-xs sm:text-sm mt-0.5">
-                  Full-time, Contract, or Technical Consulting • Flexible for Global Remote &amp; Relocation
+                Open to Remote &amp; Relocation ( Delhi, Noida, Gurgaon, Pune, Bangalore, Hyderabad )
                 </p>
               </div>
 
@@ -179,7 +179,7 @@ const Contact = () => {
                   <div className="min-w-0">
                     <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Location</p>
                     <p className="text-sm sm:text-base font-bold text-slate-800 group-hover:text-purple transition-colors duration-200">
-                      New Delhi, India <span className="text-xs sm:text-sm font-normal text-slate-500">• Open to Relocation</span>
+                      New Delhi, India 
                     </p>
                   </div>
                 </div>
