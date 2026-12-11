@@ -131,7 +131,7 @@ const Hero = () => {
                     ease: "easeInOut",
                   }}
                   className="rounded-full w-full h-full object-cover bg-white shadow-inner"
-                  src={assets.profileImg2}
+                  src={assets.profileImg3}
                   alt="Deepak Gupta - Profile"
                 />
               </div>

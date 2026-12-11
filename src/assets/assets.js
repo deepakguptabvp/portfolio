@@ -17,6 +17,7 @@ import {
 import profileImg from "../assets/profile.jpg";
 import profileImg1 from "../assets/profileImg1.avif";
 import profileImg2 from "../assets/profileImg2.avif";
+import profileImg3 from "../assets/profileImg3.avif";
 import projectImg2 from "../assets/project2.avif";
 import projectImg4 from "../assets/project4.avif";
 import weatherImg3 from "../assets/weather-3.jpg";
@@ -32,6 +33,7 @@ export const assets = {
   profileImg,
   profileImg1,
   profileImg2,
+  profileImg3,
 };
 
 export const aboutInfo = [
@@ -179,13 +181,15 @@ export const workData = [
     company: "Cetpa Infotech Pvt. Ltd.",
     duration: "Apr 2026 - Present",
     description:
-      "Working on enterprise-level business applications for a government client (DFCCIL), contributing to the development and enhancement of scalable frontend solutions.",
+      "Contributing to an enterprise HRMS platform for DFCCIL built on a Micro Frontend architecture with separate Redux stores and CI/CD pipelines. Developing React.js and TypeScript features across multiple business modules —digitizing manual workflows for 5,000+ active users. Designing role-based approval dashboards and dynamic validated forms using React Hook Form, Zod, Redux Toolkit, and Axios, while standardizing reusable Shadcn UI and Tailwind CSS components to pass SonarQube quality gates.",
     techStack: [
       "HTML",
       "CSS",
       "Tailwind CSS",
+      "Shadcn UI",
       "TypeScript",
       "React.js",
+      "Micro Frontends",
       "Redux Toolkit",
       "Zod",
       "REST APIs",
@@ -201,7 +205,7 @@ export const workData = [
     company: "Big Brand Bucket Pvt. Ltd.",
     duration: "Apr 2024 - Nov 2025",
     description:
-      "Developed multiple websites for a single client, handling the complete frontend development lifecycle from understanding business requirements to delivering the final product.",
+      "Led frontend development for three concurrent client-facing web applications using React.js and Next.js, translating evolving Figma designs into pixel-perfect, responsive UIs. Built dynamic routing, advanced search, custom filtering, and reusable components while optimizing rendering to achieve a 100/100 Lighthouse Performance score and LCP under 2.5s.",
     techStack: [
       "HTML",
       "CSS",
@@ -212,6 +216,7 @@ export const workData = [
       "Next.js",
       "Redux",
       "REST APIs",
+      "Figma",
       "Node.js",
       "Express.js",
       "MongoDB",
@@ -223,40 +228,24 @@ export const workData = [
   {
     role: "Jr. Software Engineer",
     company: "Cognizant, Noida (Hybrid)",
-    duration: "Aug 2023 - Feb 2024",
+    duration: "Aug 2022 - Feb 2024",
     description:
-      "Developed and maintained web applications using modern frontend technologies, with a focus on responsive UI development, reusable components, API integration, and performance optimization. Worked closely with team members to deliver functional and user-centric solutions aligned with project requirements.",
-    techStack: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "React.js",
-      "Angular",
-      "REST APIs",
-      "MongoDB",
-      "MySQL",
-      "Git",
-      "GitLab",
-    ],
-  },
-  {
-    role: "Programmer Analyst Trainee",
-    company: "Cognizant, Noida (Hybrid)",
-    duration: "Aug 2022 - Aug 2023",
-    description:
-      "Started my professional journey by developing web applications and building a strong foundation in frontend and backend technologies. Worked with Angular, TypeScript, Java, and Spring Boot while gaining experience in application development, debugging, database integration, and software development practices.",
+      "Developed and maintained full-stack and frontend web applications with a focus on responsive UI development, reusable components, REST API integration, debugging, and performance optimization. Worked closely with cross-functional teams using React.js, Angular, TypeScript, Java, and Spring Boot to deliver scalable, user-centric solutions.",
     techStack: [
       "HTML",
       "CSS",
       "JavaScript",
       "TypeScript",
+      "React.js",
       "Angular",
       "Material UI",
       "Java",
       "Spring Boot",
+      "REST APIs",
       "MongoDB",
       "MySQL",
       "Git",
+      "GitLab",
     ],
   },
 ];

@@ -11,7 +11,7 @@ import {
   FaCheck,
   FaGlobe,
 } from "react-icons/fa";
-import resume from "../assets/Deepak_Gupta_React_Frontend_Developer.pdf";
+import resume from "../assets/DeepakGupta_React_FrontendDeveloper.pdf";
 import contactBg from "../assets/contact-bg.jpg";
 
 const Contact = () => {

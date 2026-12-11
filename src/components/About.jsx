@@ -22,17 +22,19 @@ const About = () => {
         </p>
 
         {/* Image + Journey */}
-        <div className="flex flex-col md:flex-row items-center gap-12 lg:gap-16">
-          <div className="md:w-1/2 rounded-2xl overflow-hidden shadow-xl border border-slate-200/80 bg-slate-100">
-            <motion.img
-              initial={{ opacity: 0, scale: 0.95 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, ease: "easeOut" }}
-              viewport={{ once: true }}
-              className="w-full h-auto object-cover hover:scale-102 transition duration-500"
-              src={assets.profileImg2}
-              alt="Deepak Gupta - Profile"
-            />
+        <div className="flex flex-col md:flex-row items-center gap-10 lg:gap-14">
+          <div className="w-full md:w-5/12 flex justify-center">
+            <div className="w-full max-w-sm md:max-w-md aspect-[4/5] rounded-2xl overflow-hidden shadow-xl border border-slate-200/80 bg-slate-100">
+              <motion.img
+                initial={{ opacity: 0, scale: 0.95 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.8, ease: "easeOut" }}
+                viewport={{ once: true }}
+                className="w-full h-full object-cover object-bottom hover:scale-102 transition duration-500"
+                src={assets.profileImg3}
+                alt="Deepak Gupta - Profile"
+              />
+            </div>
           </div>
 
           {/* Text */}
@@ -41,7 +43,7 @@ const About = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
             viewport={{ once: true }}
-            className="md:w-1/2"
+            className="w-full md:w-7/12"
           >
             <div>
               <h3 className="text-2xl font-bold text-slate-900 mb-4">My Journey</h3>
