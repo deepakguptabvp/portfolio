@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { workData } from "../assets/assets";
+import { renderHighlightedText } from "../utils/helpers";
 
 const WorkExperience = () => {
   return (
@@ -44,7 +45,7 @@ const WorkExperience = () => {
                   </div>
 
                   <p className="text-slate-600 mb-5 leading-relaxed text-sm sm:text-base">
-                    {data.description}
+                    {renderHighlightedText(data.description)}
                   </p>
 
                   <div className="flex flex-wrap gap-2 pt-2 border-t border-slate-100">

@@ -20,7 +20,7 @@ const Projects = () => {
           Featured <span className="text-purple">Projects</span>
         </h2>
         <p className="text-slate-600 text-center max-w-2xl mx-auto mb-16 text-sm sm:text-base">
-          A showcase of scalable web applications, modern UI platforms, and fullstack solutions I've built.
+          Production-grade fullstack systems, automated outreach pipelines, and high-performance React &amp; Next.js applications engineered for scale.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 px-2 md:px-0">

@@ -1,17 +1,6 @@
 import React from "react";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
-
-const getDomain = (url, fallbackTitle) => {
-  try {
-    if (url && url !== "#") {
-      const parsed = new URL(url);
-      return parsed.hostname.replace("www.", "");
-    }
-  } catch (e) {
-    // ignore
-  }
-  return `${fallbackTitle.toLowerCase().replace(/[^a-z0-9]/g, "")}.dev`;
-};
+import { getDomain } from "../utils/helpers";
 
 const ProjectCard = ({ title, description, image, tech, demo, code }) => {
   const domain = getDomain(demo, title);

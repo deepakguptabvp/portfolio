@@ -5,9 +5,9 @@ import { FaArrowRight, FaCode, FaCheckCircle, FaLaptopCode } from "react-icons/f
 
 const roles = [
   "Frontend Developer",
-  "React & Next.js Developer",
-  "Fullstack Engineer",
-  "Prompt Engineer"
+  "React.js & Next.js Developer",
+  "MERN Stack Developer",
+  "AI Prompt Engineer"
 ];
 
 const Hero = () => {

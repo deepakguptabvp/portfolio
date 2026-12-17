@@ -21,6 +21,7 @@ import profileImg3 from "../assets/profileImg3.avif";
 import projectImg2 from "../assets/project2.avif";
 import projectImg4 from "../assets/project4.avif";
 import weatherImg3 from "../assets/weather-3.jpg";
+import pinghrPreview from "../assets/pinghr-preview.svg";
 import { SiGmail } from "react-icons/si";
 // import projectImg1 from "../assets/project1.avif";
 // import projectImg3 from "../assets/project3.avif";
@@ -113,11 +114,45 @@ export const skills = [
 
 export const projects = [
   {
+    title: "PingHR - Automated HR Outreach",
+    description:
+      "A full-stack job application automation platform for bulk individual recruiter emails with Gmail API / OAuth 2.0, auto-attached resumes, 30-day duplicate prevention, and real-time MongoDB analytics.",
+    image: pinghrPreview,
+    tech: [
+      "React.js",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Gmail API",
+      "OAuth 2.0",
+      "JWT",
+      "Multer",
+    ],
+    demo: "https://pinghr-web.vercel.app/",
+    code: "https://github.com/deepakguptabvp/PingHr/tree/main/phase2-web",
+  },
+
+  {
     title: "UrbanStayz",
     description:
       "A modern PG discovery platform enabling users to find affordable accommodations with a clean, responsive UI and optimized browsing experience.",
     image: "https://bookmypg.co.in/assets/front/images/about.png",
-    tech: ["React.js", "Tailwind CSS", "HTML", "JavaScript"],
+    tech: [
+      "React.js",
+      "Tailwind CSS",
+      "Redux Toolkit",
+      "Axios",
+      "React Router",
+      "Framer Motion",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Gemini AI",
+    ],
     demo: "https://urbanstayz-gray.vercel.app/",
     code: "https://github.com/deepakguptabvp/UrbanStayz-Frontend",
   },
@@ -127,7 +162,7 @@ export const projects = [
     description:
       "An interactive music learning platform built with modern UI and smooth animations, delivering an engaging and scalable user experience.",
     image: "https://calarts.edu/sites/default/files/2024-11/music.jpg",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    tech: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Simplex Noise"],
     demo: "https://tune-masters-academy.vercel.app/",
     code: "https://github.com/deepakguptabvp/TuneMasters-Academy",
   },
@@ -137,7 +172,7 @@ export const projects = [
     description:
       "A responsive personal portfolio showcasing projects and skills with clean UI, smooth animations, and optimized performance.",
     image: projectImg4,
-    tech: ["React.js", "Tailwind CSS", "Framer Motion"],
+    tech: ["React.js", "Vite", "Tailwind CSS", "Framer Motion", "React Router", "React Icons", "JavaScript"],
     demo: "https://portfolio-deepak-gupta.vercel.app/",
     code: "https://github.com/deepakguptabvp/portfolio",
   },
@@ -158,7 +193,7 @@ export const projects = [
     description:
       "A modern productivity workspace featuring multi-view boards (List & Grid), dynamic subtask checklists with confetti celebrations, priority filters, and persistent task analytics.",
     image: projectImg2,
-    tech: ["React.js", "Tailwind CSS", "Vite", "JavaScript"],
+    tech: ["React.js", "Vite", "Tailwind CSS", "React Router", "React Icons", "Canvas Confetti", "JavaScript"],
     demo: "https://focus-board-deepak.vercel.app/",
     code: "https://github.com/deepakguptabvp/focus-board",
   },
@@ -168,7 +203,7 @@ export const projects = [
     description:
       "A dynamic weather dashboard featuring 5-day & 24-hr forecasts, live Air Quality Index (AQI), voice search, animated sun-arc tracking, and ambient weather soundscapes.",
     image: weatherImg3,
-    tech: ["Next.js", "Tailwind CSS", "OpenWeather API", "Web Audio API"],
+    tech: ["Next.js", "Tailwind CSS", "OpenWeather API", "Web Audio API", "Web Speech API"],
     demo: "https://skycast-app-beige.vercel.app/",
     code: "https://github.com/deepakguptabvp/skycast-app",
   },
