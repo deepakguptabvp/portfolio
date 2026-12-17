@@ -88,17 +88,17 @@ const Hero = () => {
             </p>
 
             {/* CTAs */}
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 pt-2">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 px-6 py-3.5 bg-linear-to-r from-purple to-indigo-600 hover:from-purple-dark hover:to-indigo-700 text-white font-semibold rounded-xl shadow-md shadow-purple/25 hover:shadow-lg hover:shadow-purple/35 transition-all duration-200"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 text-sm sm:text-base bg-linear-to-r from-purple to-indigo-600 hover:from-purple-dark hover:to-indigo-700 text-white font-semibold rounded-xl shadow-md shadow-purple/25 hover:shadow-lg hover:shadow-purple/35 transition-all duration-200"
               >
                 <span>View Featured Work</span>
                 <FaArrowRight className="text-xs" />
               </a>
               <a
                 href="#contact"
-                className="px-6 py-3.5 bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-semibold rounded-xl shadow-xs hover:border-purple hover:text-purple transition-all duration-200"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-5 sm:px-6 py-3 sm:py-3.5 text-sm sm:text-base bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-semibold rounded-xl shadow-xs hover:border-purple hover:text-purple transition-all duration-200"
               >
                 Get In Touch
               </a>
