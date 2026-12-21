@@ -21,7 +21,8 @@ import profileImg3 from "../assets/profileImg3.avif";
 import projectImg2 from "../assets/project2.avif";
 import projectImg4 from "../assets/project4.avif";
 import weatherImg3 from "../assets/weather-3.jpg";
-import pinghrPreview from "../assets/pinghr-preview.svg";
+import pinghrPreview from "../assets/pinghr-preview.jpg";
+import urbanstayzPreview from "../assets/urbanstayz-preview.jpg";
 import { SiGmail } from "react-icons/si";
 // import projectImg1 from "../assets/project1.avif";
 // import projectImg3 from "../assets/project3.avif";
@@ -114,6 +115,28 @@ export const skills = [
 
 export const projects = [
   {
+    title: "UrbanStayz - Mordern Living",
+    description:
+      "A modern PG discovery platform enabling users to find affordable accommodations with a clean, responsive UI and optimized browsing experience.",
+    image: urbanstayzPreview,
+    tech: [
+      "React.js",
+      "Tailwind CSS",
+      "Redux Toolkit",
+      "Axios",
+      "React Router",
+      "Framer Motion",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Gemini AI",
+    ],
+    demo: "https://urbanstayz-gray.vercel.app/",
+    code: "https://github.com/deepakguptabvp/UrbanStayz-Frontend",
+  },
+
+  {
     title: "PingHR - Automated HR Outreach",
     description:
       "A full-stack job application automation platform for bulk individual recruiter emails with Gmail API / OAuth 2.0, auto-attached resumes, 30-day duplicate prevention, and real-time MongoDB analytics.",
@@ -133,28 +156,6 @@ export const projects = [
     ],
     demo: "https://pinghr-web.vercel.app/",
     code: "https://github.com/deepakguptabvp/PingHr/tree/main/phase2-web",
-  },
-
-  {
-    title: "UrbanStayz",
-    description:
-      "A modern PG discovery platform enabling users to find affordable accommodations with a clean, responsive UI and optimized browsing experience.",
-    image: "https://bookmypg.co.in/assets/front/images/about.png",
-    tech: [
-      "React.js",
-      "Tailwind CSS",
-      "Redux Toolkit",
-      "Axios",
-      "React Router",
-      "Framer Motion",
-      "JavaScript",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Gemini AI",
-    ],
-    demo: "https://urbanstayz-gray.vercel.app/",
-    code: "https://github.com/deepakguptabvp/UrbanStayz-Frontend",
   },
 
   {
@@ -189,7 +190,7 @@ export const projects = [
   // },
 
   {
-    title: "FocusBoard - Task Management App",
+    title: "FocusBoard - Task Management",
     description:
       "A modern productivity workspace featuring multi-view boards (List & Grid), dynamic subtask checklists with confetti celebrations, priority filters, and persistent task analytics.",
     image: projectImg2,
