@@ -1,18 +1,26 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import {
+  FaArrowRight,
+  FaCheck,
+  FaCopy,
   FaDownload,
   FaEnvelope,
+  FaExternalLinkAlt,
   FaGithub,
   FaLinkedin,
   FaMapMarkerAlt,
   FaPhone,
-  FaCopy,
-  FaCheck,
-  FaGlobe,
 } from "react-icons/fa";
 import resume from "../assets/DeepakGupta_React_FrontendDeveloper.pdf";
-import contactBg from "../assets/contact-bg.jpg";
+
+const RELOCATION_HUBS = [
+  "Remote",
+  "Delhi NCR",
+  "Bangalore",
+  "Pune",
+  "Hyderabad",
+];
 
 const Contact = () => {
   const [copiedField, setCopiedField] = useState(null);
@@ -23,6 +31,50 @@ const Contact = () => {
     setTimeout(() => setCopiedField(null), 2200);
   };
 
+  const contactChannels = [
+    {
+      id: "email",
+      label: "Email",
+      value: "deepakgupta.150743@gmail.com",
+      copyValue: "deepakgupta.150743@gmail.com",
+      href: "mailto:deepakgupta.150743@gmail.com",
+      icon: FaEnvelope,
+    },
+    {
+      id: "phone",
+      label: "Phone / WhatsApp",
+      value: "(+91) 9643080715",
+      copyValue: "+919643080715",
+      href: "tel:+919643080715",
+      icon: FaPhone,
+    },
+    {
+      id: "location",
+      label: "Location",
+      value: "New Delhi, India",
+      href: "https://maps.google.com/?q=New+Delhi,+India",
+      external: true,
+      icon: FaMapMarkerAlt,
+    },
+  ];
+
+  const socialProfiles = [
+    {
+      name: "GitHub",
+      handle: "@deepakguptabvp",
+      href: "https://github.com/deepakguptabvp?tab=repositories",
+      icon: FaGithub,
+      hoverClass: "hover:border-slate-900 hover:bg-slate-900 hover:text-white",
+    },
+    {
+      name: "LinkedIn",
+      handle: "deepakgupta1597",
+      href: "https://www.linkedin.com/in/deepakgupta1597/",
+      icon: FaLinkedin,
+      hoverClass: "hover:border-[#0077b5] hover:bg-[#0077b5] hover:text-white",
+    },
+  ];
+
   return (
     <motion.section
       initial={{ opacity: 0, y: 40 }}
@@ -31,209 +83,197 @@ const Contact = () => {
       viewport={{ once: true }}
       id="contact"
       aria-labelledby="contact-heading"
-      className="py-24 relative overflow-hidden bg-slate-50 border-t border-slate-200/60"
+      className="py-16 sm:py-24 relative overflow-hidden bg-white border-t border-slate-200/70"
     >
-      {/* Balanced Twilight Workspace Background Image */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat pointer-events-none scale-105"
-        style={{ backgroundImage: `url(${contactBg})` }}
-      />
+      {/* Subtle Ambient Accent Glows */}
+      <div className="absolute -top-24 -left-24 w-80 h-80 bg-purple/8 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-indigo-200/30 rounded-full blur-3xl pointer-events-none" />
 
-      {/* Balanced Semi-Transparent Overlay (Midtones between Light & Dark) */}
-      <div className="absolute inset-0 bg-linear-to-br from-white/20 via-slate-100/90 to-slate-900/20 backdrop-blur-[0.5px] pointer-events-none" />
-
-      {/* Ambient Pastel Glow Mesh */}
-      <div className="absolute top-1/4 -left-20 w-80 h-80 bg-purple/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-10 -right-20 w-96 h-96 bg-blue-200/30 rounded-full blur-3xl pointer-events-none" />
-
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10">
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 text-emerald-700 text-xs font-bold uppercase tracking-wider mb-4 shadow-2xs">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
+        <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 text-emerald-700 text-xs font-bold uppercase tracking-wider mb-4">
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+            </span>
             <span>Available for Opportunities</span>
           </div>
+
           <h2
             id="contact-heading"
-            className="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4"
+            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight mb-4"
           >
-            Let's Build Something <span className="text-purple">Remarkable</span>
+            Let's Build Something{" "}
+            <span className="text-purple">Remarkable</span>
           </h2>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Whether you have an enterprise project, a frontend engineering role, or want to discuss technical architecture — my inbox is always open.
+            Whether you're hiring for a Frontend / Full Stack Engineer role or
+            need scalable React &amp; Next.js architecture — let's connect.
           </p>
         </div>
 
-        {/* Centered Max-W-5xl Contact Hub */}
-        <div className="max-w-5xl mx-auto space-y-6">
-          {/* 1st Div: Unified Contact & Availability Details Card */}
-          <div className="bg-white/95 backdrop-blur-md border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
-            {/* Top: Live Employment Status */}
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-6 border-b border-slate-100">
-              <div>
-                <div className="flex items-center gap-2.5 mb-2">
-                  <span className="relative flex h-3 w-3">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
-                  </span>
-                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">
-                    Employment Status
-                  </h3>
-                </div>
-                <p className="text-slate-800 font-bold text-base sm:text-lg">
-                  Open to Frontend Developer &amp; Full Stack Developer Roles
+        {/* 2-Column Bento Contact Layout */}
+        <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          {/* Left Column: Direct Contact Channels + Availability */}
+          <div className="lg:col-span-7 bg-dark-200/70 border border-slate-200/90 rounded-3xl p-5 sm:p-8 flex flex-col justify-between gap-6 shadow-xs">
+            <div>
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <p className="text-xs font-bold uppercase tracking-wider text-purple">
+                  Direct Channels
                 </p>
-                <p className="text-slate-600 text-xs sm:text-sm mt-0.5">
-                Open to Remote &amp; Relocation ( Delhi, Noida, Gurgaon, Pune, Bangalore, Hyderabad )
-                </p>
-              </div>
-
-              <div className="shrink-0 self-start sm:self-center">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200/80">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                  Available Now
+                <span className="text-xs font-semibold text-slate-500">
+                  Response time: &lt; 24 hrs
                 </span>
+              </div>
+              <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
+                Open to Frontend &amp; Full Stack Roles
+              </h3>
+              <div className="flex flex-wrap gap-1.5 mt-3">
+                {RELOCATION_HUBS.map((hub) => (
+                  <span
+                    key={hub}
+                    className="px-2.5 py-1 rounded-md bg-white border border-slate-200/80 text-slate-600 text-xs font-medium"
+                  >
+                    {hub}
+                  </span>
+                ))}
               </div>
             </div>
 
-            {/* Bottom: 3 Direct Channels Stacked Vertically */}
             <div className="space-y-3">
-              {/* Email */}
-              <div className="bg-slate-50/80 border border-slate-200/80 rounded-2xl p-4 sm:p-4.5 flex items-center justify-between hover:bg-white hover:border-purple/40 hover:shadow-xs transition-all duration-200 group">
-                <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
-                  <div className="w-11 h-11 rounded-xl bg-purple/10 text-purple flex items-center justify-center text-lg shrink-0 group-hover:bg-purple group-hover:text-white transition-colors duration-200">
-                    <FaEnvelope />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Email Address</p>
-                    <a
-                      href="mailto:deepakgupta.150743@gmail.com"
-                      className="text-sm sm:text-base font-bold text-slate-800 hover:text-purple truncate block"
-                    >
-                      deepakgupta.150743@gmail.com
-                    </a>
-                  </div>
-                </div>
+              {contactChannels.map((channel) => {
+                const Icon = channel.icon;
+                const isCopied = copiedField === channel.id;
 
-                <button
-                  type="button"
-                  onClick={() => handleCopy("deepakgupta.150743@gmail.com", "email")}
-                  title="Copy email to clipboard"
-                  className="p-2.5 sm:px-3 sm:py-2.5 rounded-lg border border-slate-200 hover:border-purple text-slate-500 hover:text-purple hover:bg-purple/5 transition-all duration-200 shrink-0 ml-2 cursor-pointer"
-                >
-                  {copiedField === "email" ? (
-                    <span className="flex items-center gap-1.5 text-xs text-emerald-600 font-bold">
-                      <FaCheck /> Copied
-                    </span>
-                  ) : (
-                    <span className="flex items-center gap-1.5 text-xs text-slate-600 font-semibold">
-                      <FaCopy className="text-sm" />
-                      <span className="hidden sm:inline">Copy</span>
-                    </span>
-                  )}
-                </button>
-              </div>
+                return (
+                  <div
+                    key={channel.id}
+                    className="bg-white border border-slate-200/90 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between gap-3 hover:border-purple/40 hover:shadow-sm transition-all duration-200 group"
+                  >
+                    <div className="flex items-center gap-3.5 min-w-0">
+                      <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-purple/10 text-purple flex items-center justify-center text-base sm:text-lg shrink-0 group-hover:bg-purple group-hover:text-white transition-colors duration-200">
+                        <Icon />
+                      </div>
+                      <div className="min-w-0">
+                        <p className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">
+                          {channel.label}
+                        </p>
+                        <a
+                          href={channel.href}
+                          target={channel.external ? "_blank" : undefined}
+                          rel={
+                            channel.external ? "noopener noreferrer" : undefined
+                          }
+                          className="text-sm sm:text-base font-bold text-slate-800 hover:text-purple truncate block transition-colors"
+                        >
+                          {channel.value}
+                        </a>
+                      </div>
+                    </div>
 
-              {/* Phone */}
-              <div className="bg-slate-50/80 border border-slate-200/80 rounded-2xl p-4 sm:p-4.5 flex items-center justify-between hover:bg-white hover:border-purple/40 hover:shadow-xs transition-all duration-200 group">
-                <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
-                  <div className="w-11 h-11 rounded-xl bg-purple/10 text-purple flex items-center justify-center text-lg shrink-0 group-hover:bg-purple group-hover:text-white transition-colors duration-200">
-                    <FaPhone />
+                    {channel.copyValue ? (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          handleCopy(channel.copyValue, channel.id)
+                        }
+                        title={`Copy ${channel.label}`}
+                        className="px-3 py-2 rounded-lg border border-slate-200 text-slate-600 hover:border-purple hover:text-purple hover:bg-purple/5 transition-all duration-200 shrink-0 cursor-pointer text-xs font-semibold inline-flex items-center gap-1.5"
+                      >
+                        {isCopied ? (
+                          <span className="inline-flex items-center gap-1.5 text-emerald-600 font-bold">
+                            <FaCheck /> Copied
+                          </span>
+                        ) : (
+                          <>
+                            <FaCopy />
+                            <span className="hidden sm:inline">Copy</span>
+                          </>
+                        )}
+                      </button>
+                    ) : (
+                      <a
+                        href={channel.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title="Open in Google Maps"
+                        className="px-3 py-2 rounded-lg border border-slate-200 text-slate-600 hover:border-purple hover:text-purple hover:bg-purple/5 transition-all duration-200 shrink-0 text-xs font-semibold inline-flex items-center gap-1.5"
+                      >
+                        <FaExternalLinkAlt className="text-[11px]" />
+                        <span className="hidden sm:inline">Maps</span>
+                      </a>
+                    )}
                   </div>
-                  <div className="min-w-0">
-                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Phone / WhatsApp</p>
-                    <a
-                      href="tel:+919643080715"
-                      className="text-sm sm:text-base font-bold text-slate-800 hover:text-purple truncate block"
-                    >
-                      (+91) 9643080715
-                    </a>
-                  </div>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => handleCopy("+919643080715", "phone")}
-                  title="Copy phone to clipboard"
-                  className="p-2.5 sm:px-3 sm:py-2.5 rounded-lg border border-slate-200 hover:border-purple text-slate-500 hover:text-purple hover:bg-purple/5 transition-all duration-200 shrink-0 ml-2 cursor-pointer"
-                >
-                  {copiedField === "phone" ? (
-                    <span className="flex items-center gap-1.5 text-xs text-emerald-600 font-bold">
-                      <FaCheck /> Copied
-                    </span>
-                  ) : (
-                    <span className="flex items-center gap-1.5 text-xs text-slate-600 font-semibold">
-                      <FaCopy className="text-sm" />
-                      <span className="hidden sm:inline">Copy</span>
-                    </span>
-                  )}
-                </button>
-              </div>
-
-              {/* Location */}
-              <div className="bg-slate-50/80 border border-slate-200/80 rounded-2xl p-4 sm:p-4.5 flex items-center justify-between hover:bg-white hover:border-purple/40 hover:shadow-xs transition-all duration-200 group">
-                <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
-                  <div className="w-11 h-11 rounded-xl bg-purple/10 text-purple flex items-center justify-center text-lg shrink-0 group-hover:bg-purple group-hover:text-white transition-colors duration-200">
-                    <FaMapMarkerAlt />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Location</p>
-                    <p className="text-sm sm:text-base font-bold text-slate-800 group-hover:text-purple transition-colors duration-200">
-                      New Delhi, India 
-                    </p>
-                  </div>
-                </div>
-
-                <a
-                  href="https://maps.google.com/?q=New+Delhi,+India"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title="View New Delhi on Google Maps"
-                  className="p-2.5 sm:px-3.5 sm:py-2 rounded-lg border border-slate-200 hover:border-purple text-slate-500 hover:text-purple hover:bg-purple/5 transition-all duration-200 shrink-0 ml-2 cursor-pointer inline-flex items-center gap-1.5"
-                >
-                  <FaGlobe className="text-sm" />
-                  <span className="hidden sm:inline text-xs font-semibold">Maps</span>
-                </a>
-              </div>
+                );
+              })}
             </div>
           </div>
 
-          {/* 2nd Div: Professional Profiles & Resume CTA */}
-          <div className="bg-white/95 backdrop-blur-md border border-slate-200/90 rounded-3xl p-6 sm:p-7 space-y-4 shadow-sm">
-            <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">
-              Professional Profiles &amp; Resume
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <a
-                href="https://github.com/deepakguptabvp?tab=repositories"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex-1 min-w-[140px] inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-800 hover:bg-slate-900 hover:text-white hover:border-slate-900 transition-all duration-200 font-semibold text-xs sm:text-sm shadow-2xs"
-              >
-                <FaGithub className="text-base" />
-                <span>GitHub</span>
-              </a>
+          {/* Right Column: Resume & Social Profiles */}
+          <div className="lg:col-span-5 flex flex-col gap-5">
+            {/* Dark Contrast CTA Card */}
+            <div className="relative overflow-hidden rounded-3xl bg-slate-900 text-white p-6 sm:p-8 flex flex-col justify-between flex-1 shadow-xl">
+              <div className="absolute -top-16 -right-16 w-48 h-48 bg-purple/30 rounded-full blur-2xl pointer-events-none" />
+              <div className="relative z-10">
+                <span className="inline-block px-3 py-1 rounded-full bg-white/10 border border-white/15 text-purple-200 text-xs font-semibold mb-4">
+                  3.5+ Years Experience
+                </span>
+                <h3 className="text-2xl font-extrabold leading-snug mb-2">
+                  Ready to Contribute From Day One
+                </h3>
+                <p className="text-slate-300 text-sm leading-relaxed mb-6">
+                  React.js, Next.js, TypeScript, Micro Frontends &amp; scalable
+                  REST/Fullstack architectures. Grab my latest resume or drop a
+                  direct email.
+                </p>
+              </div>
 
-              <a
-                href="https://www.linkedin.com/in/deepakgupta1597/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex-1 min-w-35 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-800 hover:bg-[#0077b5] hover:text-white hover:border-[#0077b5] transition-all duration-200 font-semibold text-xs sm:text-sm shadow-2xs"
-              >
-                <FaLinkedin className="text-base" />
-                <span>LinkedIn</span>
-              </a>
+              <div className="relative z-10 space-y-3">
+                <a
+                  href={resume}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-linear-to-r from-purple to-indigo-600 hover:from-purple-dark hover:to-indigo-700 text-white font-semibold text-sm shadow-lg shadow-purple/30 transition-all duration-200"
+                >
+                  <FaDownload className="text-sm" />
+                  <span>Download Resume</span>
+                </a>
+                <a
+                  href="mailto:deepakgupta.150743@gmail.com"
+                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm transition-all duration-200"
+                >
+                  <span>Send Direct Email</span>
+                  <FaArrowRight className="text-xs" />
+                </a>
+              </div>
             </div>
 
-            <a
-              href={resume}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-linear-to-r from-purple to-indigo-600 hover:from-purple-dark hover:to-indigo-700 text-white font-semibold text-sm shadow-md shadow-purple/20 transition-all duration-200 cursor-pointer"
-            >
-              <FaDownload className="text-sm" />
-              <span>Download Resume</span>
-            </a>
+            {/* Social Links Grid */}
+            <div className="grid grid-cols-2 gap-3">
+              {socialProfiles.map((profile) => {
+                const Icon = profile.icon;
+                return (
+                  <a
+                    key={profile.name}
+                    href={profile.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`bg-dark-200/70 border border-slate-200/90 rounded-2xl p-4 flex items-center gap-3 text-slate-800 transition-all duration-200 group ${profile.hoverClass}`}
+                  >
+                    <Icon className="text-xl shrink-0" />
+                    <div className="min-w-0">
+                      <p className="text-sm font-bold leading-tight">
+                        {profile.name}
+                      </p>
+                      <p className="text-[11px] opacity-70 truncate">
+                        {profile.handle}
+                      </p>
+                    </div>
+                  </a>
+                );
+              })}
+            </div>
           </div>
         </div>
       </div>
