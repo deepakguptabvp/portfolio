@@ -16,10 +16,11 @@ import resume from "../assets/DeepakGupta_React_FrontendDeveloper.pdf";
 
 const RELOCATION_HUBS = [
   "Remote",
-  "Delhi NCR",
+  "Delhi",
+  "Gurgaon",
+  "Noida",
   "Bangalore",
   "Pune",
-  "Hyderabad",
 ];
 
 const Contact = () => {
@@ -114,7 +115,7 @@ const Contact = () => {
         </div>
 
         {/* 2-Column Bento Contact Layout */}
-        <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* Left Column: Direct Contact Channels + Availability */}
           <div className="lg:col-span-7 bg-dark-200/70 border border-slate-200/90 rounded-3xl p-5 sm:p-8 flex flex-col justify-between gap-6 shadow-xs">
             <div>

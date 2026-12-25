@@ -74,43 +74,57 @@ export const skills = [
     title: "Frontend Development",
     icon: FaReact,
     description:
-      "Building responsive and interactive user interfaces with modern frameworks.",
-    tags: ["HTML5", "CSS3", "JavaScriptES6", "Tailwind CSS", "TypeScript", "React.js", "Next.js"],
+      "Building responsive, accessible, and high-performance user interfaces with modern React ecosystems.",
+    tags: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript (ES6)",
+      "Tailwind CSS",
+      "Redux Toolkit",
+    ],
   },
   {
-  title: "Backend & Database Development",
-  icon: FaServer,
-  description:
-    "Building RESTful APIs and managing scalable databases for reliable and efficient web applications.",
-  tags: ["Node.js", "Express.js", "MongoDB", "MySQL"],
-},
-  // {
-  //   title: 'Mobile Development',
-  //   icon: FaMobileAlt,
-  //   description: 'Building cross-platform mobile applications with modern tools.',
-  //   tags: ['React Native', 'Flutter']
-  // },
+    title: "Backend & Database",
+    icon: FaServer,
+    description:
+      "Architecting RESTful APIs, authentication flows, and scalable databases for full-stack web apps.",
+    tags: [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "MySQL",
+      "REST APIs",
+      "JWT & OAuth",
+    ],
+  },
   {
-    title: "AI Tools",
+    title: "AI & Productivity Tools",
     icon: FaRobot,
     description:
-      "Leveraging AI tools to boost productivity, automate tasks, and enhance development workflows.",
-    tags: ["ChatGPT", "Claude", "Antigravity", "Cursor"],
+      "Leveraging AI models and agentic coding tools to accelerate delivery, automation, and code quality.",
+    tags: [
+      "ChatGPT",
+      "Claude",
+      "Cursor",
+      "Antigravity",
+      "Gemini AI",
+      "Prompt Eng.",
+    ],
   },
-{
-  title: "Development Tools & Workflow",
-  icon: FaTools,
-  description:
-    "Tools and technologies I use to build, manage, test, and deliver scalable web applications.",
-  tags: [
-    "Figma",
-    "Git",
-    "GitHub",
-    "SonarQube",
-    "Azure DevOps",
-    "ESLint",
-  ],
-},
+  {
+    title: "Dev Tools & Workflow",
+    icon: FaTools,
+    description:
+      "Tools and engineering practices used to design, test, lint, and ship maintainable production code.",
+    tags: [
+      "Git",
+      "GitHub",
+      "SonarQube",
+      "Figma",
+      "ESLint",
+    ],
+  },
 ];
 
 export const projects = [
